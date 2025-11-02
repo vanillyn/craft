@@ -1,0 +1,54 @@
+{
+	"schemaVersion": 1,
+	"id": "v-o-i-d-craft-",
+	"version": "${version}",
+	"name": "v o i d-craft-",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/v-o-i-d-craft-/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "vanillyn.voidcraft.VOIDcraft",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "vanillyn.voidcraft.VOIDcraftClient",
+				"adapter": "kotlin"
+			}
+		],
+		"fabric-datagen": [
+			{
+				"value": "vanillyn.voidcraft.VOIDcraftDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"v-o-i-d-craft-.mixins.json",
+		{
+			"config": "v-o-i-d-craft-.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
